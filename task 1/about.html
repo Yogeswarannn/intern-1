@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About Alex Morgan – Full Stack Developer with 6+ years of experience in React, Node.js, and UI/UX design." />
+  <meta name="keywords" content="about Alex Morgan, developer bio, skills, experience, React, Node.js, UI design" />
+  <meta name="author" content="Alex Morgan" />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:title" content="About | Alex Morgan" />
+  <meta property="og:description" content="Learn more about Alex Morgan – developer, designer, and digital craftsperson." />
+  <meta property="og:type" content="profile" />
+  <meta property="og:url" content="https://alexmorgan.dev/about.html" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Alex Morgan",
+    "jobTitle": "Full Stack Developer",
+    "knowsAbout": ["React", "Node.js", "UI Design", "Accessibility", "TypeScript"],
+    "url": "https://alexmorgan.dev"
+  }
+  </script>
+
+  <title>About | Alex Morgan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #0a0a0a;
+      --surface: #111111;
+      --border: #222;
+      --accent: #c8a96e;
+      --text: #e8e2d9;
+      --text-muted: #7a7269;
+      --font-display: 'Playfair Display', Georgia, serif;
+      --font-body: 'DM Sans', sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+    body { background: var(--bg); color: var(--text); font-family: var(--font-body); font-weight: 300; line-height: 1.7; }
+
+    .skip-link {
+      position: absolute; top: -100px; left: 1rem;
+      background: var(--accent); color: #000; padding: 0.5rem 1rem;
+      border-radius: 4px; font-weight: 500; z-index: 9999;
+      transition: top 0.2s; text-decoration: none;
+    }
+    .skip-link:focus { top: 1rem; }
+
+    header {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      border-bottom: 1px solid var(--border);
+      background: rgba(10,10,10,0.92); backdrop-filter: blur(12px);
+    }
+    .nav-inner {
+      max-width: 1200px; margin: 0 auto; padding: 0 2rem;
+      display: flex; align-items: center; justify-content: space-between; height: 64px;
+    }
+    .logo { font-family: var(--font-display); font-size: 1.25rem; color: var(--accent); text-decoration: none; }
+    .logo:focus { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 2px; }
+
+    nav ul { list-style: none; display: flex; gap: 2.5rem; }
+    nav a { color: var(--text-muted); text-decoration: none; font-size: 0.875rem; letter-spacing: 0.08em; text-transform: uppercase; transition: color 0.2s; }
+    nav a:hover, nav a[aria-current="page"] { color: var(--accent); }
+    nav a:focus { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 2px; }
+
+    /* Page hero */
+    .page-hero {
+      padding: 140px 2rem 6rem;
+      max-width: 1200px; margin: 0 auto;
+      border-bottom: 1px solid var(--border);
+    }
+    .page-label {
+      font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase;
+      color: var(--accent); margin-bottom: 1rem;
+      display: flex; align-items: center; gap: 0.75rem;
+    }
+    .page-label::before { content: ''; display: inline-block; width: 32px; height: 1px; background: var(--accent); }
+
+    h1 { font-family: var(--font-display); font-size: clamp(2.5rem, 6vw, 5rem); line-height: 1.1; font-weight: 700; }
+    h1 em { font-style: italic; color: var(--accent); }
+
+    /* Bio section */
+    .bio-section { padding: 6rem 2rem; }
+    .bio-inner {
+      max-width: 1200px; margin: 0 auto;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: start;
+    }
+
+    .bio-text p { color: var(--text-muted); margin-bottom: 1.25rem; font-size: 1.05rem; }
+    .bio-text p:first-of-type { color: var(--text); font-size: 1.15rem; }
+
+    .bio-aside {}
+
+    h2 { font-family: var(--font-display); font-size: 1.75rem; font-weight: 700; margin-bottom: 1.5rem; }
+
+    /* Skills */
+    .skills-list { list-style: none; display: flex; flex-direction: column; gap: 1rem; margin-bottom: 3rem; }
+    .skill-item { display: flex; flex-direction: column; gap: 0.4rem; }
+    .skill-meta { display: flex; justify-content: space-between; font-size: 0.85rem; }
+    .skill-name { color: var(--text); }
+    .skill-pct { color: var(--accent); }
+
+    .skill-bar {
+      height: 3px; background: var(--border); border-radius: 2px; overflow: hidden;
+    }
+    .skill-fill {
+      height: 100%; background: var(--accent); border-radius: 2px;
+      transition: width 1s ease;
+    }
+
+    /* Timeline */
+    .timeline-section { padding: 0 2rem 6rem; }
+    .timeline-inner { max-width: 1200px; margin: 0 auto; }
+
+    .section-label { font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1rem; }
+
+    .timeline { list-style: none; position: relative; padding-left: 2rem; }
+    .timeline::before {
+      content: ''; position: absolute; left: 0; top: 0; bottom: 0;
+      width: 1px; background: var(--border);
+    }
+
+    .timeline-item { position: relative; padding: 0 0 2.5rem 2rem; }
+    .timeline-item::before {
+      content: ''; position: absolute; left: -5px; top: 6px;
+      width: 10px; height: 10px; border-radius: 50%;
+      background: var(--bg); border: 2px solid var(--accent);
+    }
+
+    .timeline-year { font-size: 0.75rem; color: var(--accent); letter-spacing: 0.1em; margin-bottom: 0.25rem; }
+    .timeline-role { font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; margin-bottom: 0.25rem; }
+    .timeline-company { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.5rem; }
+    .timeline-desc { font-size: 0.9rem; color: var(--text-muted); }
+
+    /* CTA */
+    .cta-section {
+      background: var(--surface); border-top: 1px solid var(--border);
+      padding: 5rem 2rem; text-align: center;
+    }
+    .cta-inner { max-width: 600px; margin: 0 auto; }
+    .cta-inner p { color: var(--text-muted); margin-bottom: 2rem; }
+
+    .btn {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      padding: 0.875rem 2rem; border-radius: 3px; text-decoration: none;
+      font-size: 0.875rem; font-weight: 500; letter-spacing: 0.05em; transition: all 0.2s;
+    }
+    .btn:focus { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .btn-primary { background: var(--accent); color: #000; }
+    .btn-primary:hover { background: #dfc07e; }
+
+    footer { background: var(--surface); border-top: 1px solid var(--border); padding: 3rem 2rem; text-align: center; }
+    .footer-inner { max-width: 1200px; margin: 0 auto; }
+    .footer-nav { list-style: none; display: flex; justify-content: center; gap: 2rem; margin-bottom: 2rem; flex-wrap: wrap; }
+    .footer-nav a { color: var(--text-muted); text-decoration: none; font-size: 0.875rem; transition: color 0.2s; }
+    .footer-nav a:hover { color: var(--accent); }
+    .footer-nav a:focus { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 2px; }
+    .footer-copy { font-size: 0.8rem; color: var(--text-muted); }
+
+    @media (max-width: 768px) {
+      .bio-inner { grid-template-columns: 1fr; gap: 3rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header role="banner">
+    <div class="nav-inner">
+      <a href="index.html" class="logo" aria-label="Alex Morgan – Home">AM</a>
+      <nav aria-label="Primary navigation">
+        <ul role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="portfolio.html">Work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <div class="page-hero">
+      <p class="page-label">Who I am</p>
+      <h1>Developer &amp; <em>designer</em><br/>by passion</h1>
+    </div>
+
+    <!-- Bio + Skills -->
+    <section class="bio-section" aria-labelledby="bio-heading">
+      <div class="bio-inner">
+
+        <div class="bio-text">
+          <h2 id="bio-heading" class="sr-only">About me</h2>
+          <p>
+            I'm Alex Morgan — a full-stack developer and UI designer based in San Francisco. I build purposeful digital products that sit at the intersection of clean engineering and thoughtful aesthetics.
+          </p>
+          <p>
+            With over 6 years of professional experience, I've worked with early-stage startups, growing scale-ups, and established brands. My approach is rooted in understanding the "why" before writing a single line of code.
+          </p>
+          <p>
+            When I'm not shipping products, you'll find me contributing to open-source accessibility tooling, writing about frontend architecture, or hunting for the perfect espresso shot.
+          </p>
+        </div>
+
+        <aside aria-labelledby="skills-heading">
+          <h2 id="skills-heading">Core Skills</h2>
+          <ul class="skills-list" role="list">
+            <li class="skill-item">
+              <div class="skill-meta">
+                <span class="skill-name">React / Next.js</span>
+                <span class="skill-pct" aria-label="95 percent proficiency">95%</span>
+              </div>
+              <div class="skill-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100" aria-label="React/Next.js skill level">
+                <div class="skill-fill" style="width:95%"></div>
+              </div>
+            </li>
+            <li class="skill-item">
+              <div class="skill-meta">
+                <span class="skill-name">Node.js / Python</span>
+                <span class="skill-pct" aria-label="88 percent proficiency">88%</span>
+              </div>
+              <div class="skill-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="Node.js / Python skill level">
+                <div class="skill-fill" style="width:88%"></div>
+              </div>
+            </li>
+            <li class="skill-item">
+              <div class="skill-meta">
+                <span class="skill-name">UI/UX Design</span>
+                <span class="skill-pct" aria-label="82 percent proficiency">82%</span>
+              </div>
+              <div class="skill-bar" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100" aria-label="UI/UX Design skill level">
+                <div class="skill-fill" style="width:82%"></div>
+              </div>
+            </li>
+            <li class="skill-item">
+              <div class="skill-meta">
+                <span class="skill-name">Accessibility (WCAG)</span>
+                <span class="skill-pct" aria-label="90 percent proficiency">90%</span>
+              </div>
+              <div class="skill-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="Accessibility skill level">
+                <div class="skill-fill" style="width:90%"></div>
+              </div>
+            </li>
+            <li class="skill-item">
+              <div class="skill-meta">
+                <span class="skill-name">TypeScript</span>
+                <span class="skill-pct" aria-label="85 percent proficiency">85%</span>
+              </div>
+              <div class="skill-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="TypeScript skill level">
+                <div class="skill-fill" style="width:85%"></div>
+              </div>
+            </li>
+          </ul>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- Timeline / Experience -->
+    <section class="timeline-section" aria-labelledby="exp-heading">
+      <div class="timeline-inner">
+        <p class="section-label">Experience</p>
+        <h2 id="exp-heading">Career Journey</h2>
+
+        <ol class="timeline" aria-label="Work experience timeline">
+
+          <li class="timeline-item">
+            <time class="timeline-year" datetime="2022">2022 – Present</time>
+            <p class="timeline-role">Senior Frontend Engineer</p>
+            <p class="timeline-company">Verve Labs, San Francisco</p>
+            <p class="timeline-desc">Leading frontend architecture for a fintech SaaS platform. Introduced design system and reduced bundle size by 45%.</p>
+          </li>
+
+          <li class="timeline-item">
+            <time class="timeline-year" datetime="2020">2020 – 2022</time>
+            <p class="timeline-role">Full Stack Developer</p>
+            <p class="timeline-company">Strata Digital, Remote</p>
+            <p class="timeline-desc">Built and maintained e-commerce platforms for mid-market retail clients. Spearheaded move to headless architecture.</p>
+          </li>
+
+          <li class="timeline-item">
+            <time class="timeline-year" datetime="2018">2018 – 2020</time>
+            <p class="timeline-role">Junior Developer</p>
+            <p class="timeline-company">Pixel &amp; Co, New York</p>
+            <p class="timeline-desc">Developed responsive web experiences and collaborated with design teams to implement pixel-perfect interfaces.</p>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section" aria-labelledby="cta-heading">
+      <div class="cta-inner">
+        <h2 id="cta-heading">Ready to work together?</h2>
+        <p>I'm currently open to select freelance projects and full-time opportunities.</p>
+        <a href="contact.html" class="btn btn-primary" aria-label="Go to the contact page to reach out">Let's Talk</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer role="contentinfo">
+    <div class="footer-inner">
+      <nav aria-label="Footer navigation">
+        <ul class="footer-nav" role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="portfolio.html">Work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <p class="footer-copy">
+        <span aria-hidden="true">©</span> <span id="year"></span> Alex Morgan. Built with semantic HTML5 &amp; accessibility in mind.
+      </p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

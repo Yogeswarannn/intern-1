@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Alex Morgan – Full Stack Developer & UI Designer crafting elegant digital experiences." />
+  <meta name="keywords" content="full stack developer, UI designer, portfolio, web development, React, Node.js" />
+  <meta name="author" content="Alex Morgan" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Alex Morgan | Full Stack Developer" />
+  <meta property="og:description" content="Crafting elegant digital experiences with clean code and thoughtful design." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://alexmorgan.dev" />
+
+  <!-- Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Alex Morgan",
+    "jobTitle": "Full Stack Developer",
+    "url": "https://alexmorgan.dev"
+  }
+  </script>
+
+  <title>Alex Morgan | Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #0a0a0a;
+      --surface: #111111;
+      --border: #222;
+      --accent: #c8a96e;
+      --accent-dim: #9b7c4a;
+      --text: #e8e2d9;
+      --text-muted: #7a7269;
+      --font-display: 'Playfair Display', Georgia, serif;
+      --font-body: 'DM Sans', sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-body);
+      font-weight: 300;
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    /* Skip link */
+    .skip-link {
+      position: absolute;
+      top: -100px;
+      left: 1rem;
+      background: var(--accent);
+      color: #000;
+      padding: 0.5rem 1rem;
+      border-radius: 4px;
+      font-weight: 500;
+      z-index: 9999;
+      transition: top 0.2s;
+      text-decoration: none;
+    }
+    .skip-link:focus { top: 1rem; }
+
+    /* Header / Nav */
+    header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      border-bottom: 1px solid var(--border);
+      background: rgba(10,10,10,0.92);
+      backdrop-filter: blur(12px);
+    }
+
+    .nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+    }
+
+    .logo {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      color: var(--accent);
+      text-decoration: none;
+      letter-spacing: 0.02em;
+    }
+    .logo:focus { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 2px; }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 2.5rem;
+    }
+
+    nav a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.875rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+    nav a:hover, nav a[aria-current="page"] { color: var(--accent); }
+    nav a:focus { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 2px; }
+
+    /* Hero */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 0 2rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -200px; right: -200px;
+      width: 700px; height: 700px;
+      background: radial-gradient(circle, rgba(200,169,110,0.06) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .hero-eyebrow {
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .hero-eyebrow::before {
+      content: '';
+      display: inline-block;
+      width: 32px; height: 1px;
+      background: var(--accent);
+    }
+
+    h1 {
+      font-family: var(--font-display);
+      font-size: clamp(3rem, 8vw, 7rem);
+      line-height: 1.05;
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+      color: var(--text);
+    }
+
+    h1 em {
+      font-style: italic;
+      color: var(--accent);
+    }
+
+    .hero-desc {
+      font-size: 1.125rem;
+      color: var(--text-muted);
+      max-width: 480px;
+      margin-bottom: 3rem;
+    }
+
+    .btn-group { display: flex; gap: 1rem; flex-wrap: wrap; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.875rem 2rem;
+      border-radius: 3px;
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      transition: all 0.2s;
+      cursor: pointer;
+      border: none;
+    }
+    .btn:focus { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #000;
+    }
+    .btn-primary:hover { background: #dfc07e; }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
+
+    /* Stats */
+    .stats {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 3rem 2rem;
+    }
+
+    .stats-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 2rem;
+      text-align: center;
+    }
+
+    .stat-number {
+      font-family: var(--font-display);
+      font-size: 3rem;
+      color: var(--accent);
+      line-height: 1;
+      margin-bottom: 0.5rem;
+    }
+
+    .stat-label {
+      font-size: 0.8rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    /* Section commons */
+    section { padding: 6rem 2rem; }
+
+    .section-inner { max-width: 1200px; margin: 0 auto; }
+
+    .section-label {
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 1rem;
+    }
+
+    h2 {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+      line-height: 1.2;
+    }
+
+    /* Featured work */
+    .work-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.5rem;
+      margin-top: 3rem;
+    }
+
+    .work-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+      transition: border-color 0.2s, transform 0.2s;
+      display: block;
+      text-decoration: none;
+      color: inherit;
+    }
+    .work-card:hover { border-color: var(--accent); transform: translateY(-4px); }
+    .work-card:focus { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 6px; }
+
+    .work-card-thumb {
+      height: 200px;
+      background: linear-gradient(135deg, #1a1a1a, #222);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3rem;
+    }
+
+    .work-card-body { padding: 1.5rem; }
+
+    .work-card-tag {
+      font-size: 0.7rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+
+    .work-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .work-card p { font-size: 0.9rem; color: var(--text-muted); }
+
+    /* Footer */
+    footer {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 3rem 2rem;
+      text-align: center;
+    }
+
+    .footer-inner { max-width: 1200px; margin: 0 auto; }
+
+    .footer-nav {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      margin-bottom: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .footer-nav a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.875rem;
+      transition: color 0.2s;
+    }
+    .footer-nav a:hover { color: var(--accent); }
+    .footer-nav a:focus { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 2px; }
+
+    .footer-copy {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* Animations */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .hero-inner > * {
+      animation: fadeUp 0.8s ease both;
+    }
+    .hero-eyebrow { animation-delay: 0.1s; }
+    h1 { animation-delay: 0.2s; }
+    .hero-desc { animation-delay: 0.35s; }
+    .btn-group { animation-delay: 0.5s; }
+
+    @media (max-width: 640px) {
+      nav ul { gap: 1.25rem; }
+      .btn-group { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header role="banner">
+    <div class="nav-inner">
+      <a href="index.html" class="logo" aria-label="Alex Morgan – Home">AM</a>
+      <nav aria-label="Primary navigation">
+        <ul role="list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="portfolio.html">Work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-inner">
+        <p class="hero-eyebrow" aria-hidden="true">Available for freelance</p>
+        <h1 id="hero-heading">
+          Crafting <em>elegant</em><br/>digital experiences
+        </h1>
+        <p class="hero-desc">
+          Full Stack Developer & UI Designer with 6+ years building purposeful products that balance aesthetics with performance.
+        </p>
+        <div class="btn-group">
+          <a href="portfolio.html" class="btn btn-primary" aria-label="View my portfolio work">View Work</a>
+          <a href="contact.html" class="btn btn-outline" aria-label="Get in touch with me">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <aside class="stats" aria-label="Career highlights">
+      <div class="stats-inner">
+        <div class="stat">
+          <p class="stat-number" aria-label="40 plus projects completed">40+</p>
+          <p class="stat-label">Projects Delivered</p>
+        </div>
+        <div class="stat">
+          <p class="stat-number" aria-label="6 years of experience">6</p>
+          <p class="stat-label">Years Experience</p>
+        </div>
+        <div class="stat">
+          <p class="stat-number" aria-label="28 happy clients">28</p>
+          <p class="stat-label">Happy Clients</p>
+        </div>
+        <div class="stat">
+          <p class="stat-number" aria-label="100 percent Lighthouse score">100</p>
+          <p class="stat-label">Lighthouse Score</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Featured Work -->
+    <section aria-labelledby="work-heading">
+      <div class="section-inner">
+        <p class="section-label">Selected Work</p>
+        <h2 id="work-heading">Recent Projects</h2>
+        <p style="color:var(--text-muted); max-width:520px;">
+          A curated selection of projects spanning product design, web apps, and brand experiences.
+        </p>
+
+        <div class="work-grid" role="list">
+
+          <article class="work-card" role="listitem">
+            <a href="portfolio.html#fintech" class="work-card" aria-label="Fintech Dashboard project">
+              <div class="work-card-thumb" aria-hidden="true">📊</div>
+              <div class="work-card-body">
+                <p class="work-card-tag">React · Node.js</p>
+                <h3>Fintech Dashboard</h3>
+                <p>Real-time analytics platform serving 12k daily active users with sub-200ms load times.</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="work-card" role="listitem">
+            <a href="portfolio.html#ecomm" class="work-card" aria-label="E-commerce Redesign project">
+              <div class="work-card-thumb" aria-hidden="true">🛍️</div>
+              <div class="work-card-body">
+                <p class="work-card-tag">Next.js · Shopify</p>
+                <h3>E-commerce Redesign</h3>
+                <p>Headless commerce storefront that boosted conversion by 34% post-launch.</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="work-card" role="listitem">
+            <a href="portfolio.html#saas" class="work-card" aria-label="SaaS Onboarding project">
+              <div class="work-card-thumb" aria-hidden="true">🚀</div>
+              <div class="work-card-body">
+                <p class="work-card-tag">Vue · Python</p>
+                <h3>SaaS Onboarding</h3>
+                <p>Gamified onboarding flow that reduced churn in the first 30 days by 40%.</p>
+              </div>
+            </a>
+          </article>
+
+        </div>
+
+        <div style="margin-top:3rem; text-align:center;">
+          <a href="portfolio.html" class="btn btn-outline" aria-label="See all portfolio projects">See All Projects</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer role="contentinfo">
+    <div class="footer-inner">
+      <nav aria-label="Footer navigation">
+        <ul class="footer-nav" role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="portfolio.html">Work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <p class="footer-copy">
+        <span aria-hidden="true">©</span> <span id="year"></span> Alex Morgan. Built with semantic HTML5 &amp; accessibility in mind.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
