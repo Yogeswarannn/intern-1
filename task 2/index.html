@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Alex Morgan – Full Stack Developer & UI Designer crafting elegant digital experiences." />
+  <meta name="keywords" content="full stack developer, UI designer, portfolio, web development, React, Node.js" />
+  <meta name="author" content="Alex Morgan" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Alex Morgan | Full Stack Developer" />
+  <meta property="og:description" content="Crafting elegant digital experiences with clean code and thoughtful design." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://alexmorgan.dev" />
+
+  <!-- Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Alex Morgan",
+    "jobTitle": "Full Stack Developer",
+    "url": "https://alexmorgan.dev"
+  }
+  </script>
+
+  <title>Alex Morgan | Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header role="banner">
+    <div class="nav-inner">
+      <a href="index.html" class="logo" aria-label="Alex Morgan – Home">AM<span>.</span></a>
+      
+      <div class="nav-controls">
+        <!-- Theme Toggle Button -->
+        <button id="theme-toggle" class="theme-btn" aria-label="Switch to light theme" type="button">☀️</button>
+        
+        <!-- Menu Hamburger Button -->
+        <button id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="main-nav" type="button">
+          <span class="menu-toggle-box">
+            <span class="menu-toggle-inner"></span>
+          </span>
+        </button>
+      </div>
+
+      <nav id="main-nav" aria-label="Primary navigation">
+        <ul role="list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="portfolio.html">Work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-inner">
+        <div class="hero-content animate-fade-up">
+          <p class="hero-eyebrow" aria-hidden="true">Available for freelance</p>
+          <h1 id="hero-heading">
+            Crafting <em>elegant</em><br/>digital experiences
+          </h1>
+          <p class="hero-desc">
+            Full Stack Developer & UI Designer with 6+ years building purposeful products that balance aesthetics with performance.
+          </p>
+          <div class="btn-group">
+            <a href="portfolio.html" class="btn btn-primary" aria-label="View my portfolio work">View Work</a>
+            <a href="contact.html" class="btn btn-outline" aria-label="Get in touch with me">Get in Touch</a>
+          </div>
+        </div>
+        
+        <div class="hero-graphic animate-fade-up delay-2" aria-hidden="true">
+          <div class="graphic-container">
+            <div class="glow-ring"></div>
+            <div class="glow-ring"></div>
+            <div class="graphic-sphere" title="Click or hover to interact!"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <aside class="stats" aria-label="Career highlights">
+      <div class="stats-inner">
+        <div class="stat-card animate-fade-up delay-1">
+          <p class="stat-number" aria-label="40 plus projects completed">40+</p>
+          <p class="stat-label">Projects Delivered</p>
+        </div>
+        <div class="stat-card animate-fade-up delay-2">
+          <p class="stat-number" aria-label="6 years of experience">6</p>
+          <p class="stat-label">Years Experience</p>
+        </div>
+        <div class="stat-card animate-fade-up delay-3">
+          <p class="stat-number" aria-label="28 happy clients">28</p>
+          <p class="stat-label">Happy Clients</p>
+        </div>
+        <div class="stat-card animate-fade-up delay-4">
+          <p class="stat-number" aria-label="100 percent Lighthouse score">100</p>
+          <p class="stat-label">Lighthouse Score</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Featured Work -->
+    <section aria-labelledby="work-heading">
+      <div class="section-inner">
+        <p class="section-label">Selected Work</p>
+        <h2 id="work-heading">Recent Projects</h2>
+        <p class="home-section-desc">
+          A curated selection of projects spanning product design, web apps, and brand experiences.
+        </p>
+
+        <div class="work-grid" role="list">
+
+          <article class="work-card-wrapper" role="listitem">
+            <a href="portfolio.html#fintech" class="work-card" aria-label="Fintech Dashboard project">
+              <div class="work-card-thumb" aria-hidden="true">📊</div>
+              <div class="work-card-body">
+                <p class="work-card-tag">React · Node.js</p>
+                <h3>Fintech Dashboard</h3>
+                <p>Real-time analytics platform serving 12k daily active users with sub-200ms load times.</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="work-card-wrapper" role="listitem">
+            <a href="portfolio.html#ecomm" class="work-card" aria-label="E-commerce Redesign project">
+              <div class="work-card-thumb" aria-hidden="true">🛍️</div>
+              <div class="work-card-body">
+                <p class="work-card-tag">Next.js · Shopify</p>
+                <h3>E-commerce Redesign</h3>
+                <p>Headless commerce storefront that boosted conversion by 34% post-launch.</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="work-card-wrapper" role="listitem">
+            <a href="portfolio.html#saas" class="work-card" aria-label="SaaS Onboarding project">
+              <div class="work-card-thumb" aria-hidden="true">🚀</div>
+              <div class="work-card-body">
+                <p class="work-card-tag">Vue · Python</p>
+                <h3>SaaS Onboarding</h3>
+                <p>Gamified onboarding flow that reduced churn in the first 30 days by 40%.</p>
+              </div>
+            </a>
+          </article>
+
+        </div>
+
+        <div style="margin-top:4rem; text-align:center;">
+          <a href="portfolio.html" class="btn btn-outline" aria-label="See all portfolio projects">See All Projects</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer role="contentinfo">
+    <div class="footer-inner">
+      <nav aria-label="Footer navigation">
+        <ul class="footer-nav" role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="portfolio.html">Work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <p class="footer-copy">
+        <span aria-hidden="true">©</span> <span id="year"></span> Alex Morgan. Built with semantic HTML5 &amp; accessibility in mind.
+      </p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

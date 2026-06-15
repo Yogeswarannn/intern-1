@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Alex Morgan – selected web development and UI design projects including fintech, e-commerce, and SaaS products." />
+  <meta name="keywords" content="portfolio, web projects, UI design, React apps, case studies, Alex Morgan" />
+  <meta name="author" content="Alex Morgan" />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:title" content="Work | Alex Morgan Portfolio" />
+  <meta property="og:description" content="Selected projects showcasing full-stack development and design work." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://alexmorgan.dev/portfolio.html" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Alex Morgan Portfolio",
+    "description": "Selected web development and design projects",
+    "url": "https://alexmorgan.dev/portfolio.html",
+    "author": { "@type": "Person", "name": "Alex Morgan" }
+  }
+  </script>
+
+  <title>Work | Alex Morgan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header role="banner">
+    <div class="nav-inner">
+      <a href="index.html" class="logo" aria-label="Alex Morgan – Home">AM<span>.</span></a>
+      
+      <div class="nav-controls">
+        <!-- Theme Toggle Button -->
+        <button id="theme-toggle" class="theme-btn" aria-label="Switch to light theme" type="button">☀️</button>
+        
+        <!-- Menu Hamburger Button -->
+        <button id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="main-nav" type="button">
+          <span class="menu-toggle-box">
+            <span class="menu-toggle-inner"></span>
+          </span>
+        </button>
+      </div>
+
+      <nav id="main-nav" aria-label="Primary navigation">
+        <ul role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="portfolio.html" aria-current="page">Work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <div class="page-hero animate-fade-up">
+      <p class="page-label">Selected work</p>
+      <h1>Projects &amp; <em>case studies</em></h1>
+    </div>
+
+    <!-- Filter bar -->
+    <div class="filter-bar animate-fade-up delay-1" role="group" aria-label="Filter projects by category">
+      <button class="filter-btn" aria-pressed="true" data-filter="all">All</button>
+      <button class="filter-btn" aria-pressed="false" data-filter="frontend">Frontend</button>
+      <button class="filter-btn" aria-pressed="false" data-filter="fullstack">Full Stack</button>
+      <button class="filter-btn" aria-pressed="false" data-filter="design">Design</button>
+    </div>
+
+    <!-- Projects -->
+    <section class="projects-section" aria-labelledby="projects-heading">
+      <div class="projects-inner animate-fade-up delay-2">
+        <h2 id="projects-heading" class="sr-only">All Projects</h2>
+
+        <div class="projects-grid" role="list" id="projects-grid">
+
+          <article id="fintech" class="project-card" role="listitem" data-category="fullstack" aria-labelledby="fintech-title">
+            <div class="project-thumb project-thumb-fintech" aria-hidden="true">📊</div>
+            <div class="project-body">
+              <div class="project-tags" aria-label="Technologies used">
+                <span class="tag">React</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">PostgreSQL</span>
+              </div>
+              <h3 id="fintech-title">Fintech Dashboard</h3>
+              <p class="project-desc">Real-time analytics platform serving 12k daily active users. Reduced load time from 4s to 180ms through aggressive code splitting and server-side rendering.</p>
+              <a href="#fintech" class="project-link" aria-label="View Fintech Dashboard case study">View Case Study →</a>
+            </div>
+          </article>
+
+          <article id="ecomm" class="project-card" role="listitem" data-category="fullstack" aria-labelledby="ecomm-title">
+            <div class="project-thumb project-thumb-ecomm" aria-hidden="true">🛍️</div>
+            <div class="project-body">
+              <div class="project-tags" aria-label="Technologies used">
+                <span class="tag">Next.js</span>
+                <span class="tag">Shopify</span>
+                <span class="tag">GraphQL</span>
+              </div>
+              <h3 id="ecomm-title">E-commerce Redesign</h3>
+              <p class="project-desc">Headless commerce storefront for a fashion brand. Conversion rate improved by 34% and Core Web Vitals scores reached 98/100 post-launch.</p>
+              <a href="#ecomm" class="project-link" aria-label="View E-commerce Redesign case study">View Case Study →</a>
+            </div>
+          </article>
+
+          <article id="saas" class="project-card" role="listitem" data-category="fullstack" aria-labelledby="saas-title">
+            <div class="project-thumb project-thumb-saas" aria-hidden="true">🚀</div>
+            <div class="project-body">
+              <div class="project-tags" aria-label="Technologies used">
+                <span class="tag">Vue</span>
+                <span class="tag">Python</span>
+                <span class="tag">Redis</span>
+              </div>
+              <h3 id="saas-title">SaaS Onboarding Flow</h3>
+              <p class="project-desc">Gamified onboarding experience that reduced 30-day churn by 40%. A/B tested across 3 variants to determine optimal engagement triggers.</p>
+              <a href="#saas" class="project-link" aria-label="View SaaS Onboarding case study">View Case Study →</a>
+            </div>
+          </article>
+
+          <article class="project-card" role="listitem" data-category="design" aria-labelledby="health-title">
+            <div class="project-thumb project-thumb-health" aria-hidden="true">🏥</div>
+            <div class="project-body">
+              <div class="project-tags" aria-label="Technologies used">
+                <span class="tag">Figma</span>
+                <span class="tag">React</span>
+                <span class="tag">WCAG AA</span>
+              </div>
+              <h3 id="health-title">HealthTrack App</h3>
+              <p class="project-desc">Accessible health monitoring app designed and built with full WCAG AA compliance. Passed accessibility audit with zero critical issues.</p>
+              <a href="#health-title" class="project-link" aria-label="View HealthTrack App case study">View Case Study →</a>
+            </div>
+          </article>
+
+          <article class="project-card" role="listitem" data-category="frontend" aria-labelledby="portfolio-title">
+            <div class="project-thumb project-thumb-portfolio" aria-hidden="true">🎨</div>
+            <div class="project-body">
+              <div class="project-tags" aria-label="Technologies used">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS</span>
+                <span class="tag">Semantic</span>
+              </div>
+              <h3 id="portfolio-title">This Portfolio</h3>
+              <p class="project-desc">Semantic HTML5 portfolio with 100/100 Lighthouse scores across Performance, Accessibility, SEO, and Best Practices.</p>
+              <a href="#portfolio-title" class="project-link" aria-label="View Portfolio source details">View Source →</a>
+            </div>
+          </article>
+
+          <article class="project-card" role="listitem" data-category="fullstack" aria-labelledby="api-title">
+            <div class="project-thumb project-thumb-api" aria-hidden="true">⚙️</div>
+            <div class="project-body">
+              <div class="project-tags" aria-label="Technologies used">
+                <span class="tag">Node.js</span>
+                <span class="tag">Docker</span>
+                <span class="tag">AWS</span>
+              </div>
+              <h3 id="api-title">REST API Platform</h3>
+              <p class="project-desc">Scalable microservices architecture handling 2M+ daily requests. Implemented rate limiting, caching, and zero-downtime deployments.</p>
+              <a href="#api-title" class="project-link" aria-label="View REST API Platform case study">View Case Study →</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer role="contentinfo">
+    <div class="footer-inner">
+      <nav aria-label="Footer navigation">
+        <ul class="footer-nav" role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="portfolio.html">Work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <p class="footer-copy">
+        <span aria-hidden="true">©</span> <span id="year"></span> Alex Morgan. Built with semantic HTML5 &amp; accessibility in mind.
+      </p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

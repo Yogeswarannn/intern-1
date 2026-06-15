@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Alex Morgan – reach out for freelance projects, collaborations, or job opportunities." />
+  <meta name="keywords" content="contact, hire developer, freelance, collaboration, Alex Morgan" />
+  <meta name="author" content="Alex Morgan" />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:title" content="Contact | Alex Morgan" />
+  <meta property="og:description" content="Get in touch with Alex Morgan for projects, collaborations, or opportunities." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://alexmorgan.dev/contact.html" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact Alex Morgan",
+    "url": "https://alexmorgan.dev/contact.html",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Alex Morgan",
+      "email": "hello@alexmorgan.dev"
+    }
+  }
+  </script>
+
+  <title>Contact | Alex Morgan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header role="banner">
+    <div class="nav-inner">
+      <a href="index.html" class="logo" aria-label="Alex Morgan – Home">AM<span>.</span></a>
+      
+      <div class="nav-controls">
+        <!-- Theme Toggle Button -->
+        <button id="theme-toggle" class="theme-btn" aria-label="Switch to light theme" type="button">☀️</button>
+        
+        <!-- Menu Hamburger Button -->
+        <button id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="main-nav" type="button">
+          <span class="menu-toggle-box">
+            <span class="menu-toggle-inner"></span>
+          </span>
+        </button>
+      </div>
+
+      <nav id="main-nav" aria-label="Primary navigation">
+        <ul role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="portfolio.html">Work</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <div class="page-hero animate-fade-up">
+      <p class="page-label">Get in touch</p>
+      <h1>Let's build<br/><em>something great</em></h1>
+    </div>
+
+    <section class="contact-section" aria-labelledby="contact-heading">
+      <div class="section-inner contact-inner">
+
+        <!-- Contact Info -->
+        <aside aria-labelledby="contact-info-heading" class="contact-info animate-fade-up delay-1">
+          <h2 id="contact-info-heading">Contact Information</h2>
+          <p>I'm open to freelance projects, full-time roles, and interesting collaborations. Response time is typically within 24 hours.</p>
+
+          <ul class="contact-details" role="list">
+            <li class="contact-detail">
+              <div class="contact-detail-icon" aria-hidden="true">✉️</div>
+              <div>
+                <p class="contact-detail-label">Email</p>
+                <p class="contact-detail-value">
+                  <a href="mailto:hello@alexmorgan.dev" aria-label="Send email to hello at alexmorgan dot dev">hello@alexmorgan.dev</a>
+                </p>
+              </div>
+            </li>
+            <li class="contact-detail">
+              <div class="contact-detail-icon" aria-hidden="true">📍</div>
+              <div>
+                <p class="contact-detail-label">Location</p>
+                <p class="contact-detail-value">San Francisco, CA (Remote-friendly)</p>
+              </div>
+            </li>
+            <li class="contact-detail">
+              <div class="contact-detail-icon" aria-hidden="true">💼</div>
+              <div>
+                <p class="contact-detail-label">LinkedIn</p>
+                <p class="contact-detail-value">
+                  <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="Visit Alex Morgan's LinkedIn profile (opens in new tab)">linkedin.com/in/alexmorgan</a>
+                </p>
+              </div>
+            </li>
+            <li class="contact-detail">
+              <div class="contact-detail-icon" aria-hidden="true">🐙</div>
+              <div>
+                <p class="contact-detail-label">GitHub</p>
+                <p class="contact-detail-value">
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="Visit Alex Morgan's GitHub profile (opens in new tab)">github.com/alexmorgan</a>
+                </p>
+              </div>
+            </li>
+          </ul>
+
+          <p class="availability-badge" role="status" aria-label="Currently available for work">
+            <span class="availability-dot" aria-hidden="true"></span>
+            Available for new projects
+          </p>
+        </aside>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrap animate-fade-up delay-2">
+          <h2 id="contact-heading" style="font-family:var(--font-display);font-size:1.8rem;font-weight:700;margin-bottom:1.5rem;color:var(--text-primary);">Send a Message</h2>
+
+          <!-- Live region for form feedback -->
+          <div
+            id="form-status"
+            role="alert"
+            aria-live="polite"
+            aria-atomic="true"
+          ></div>
+
+          <form
+            id="contact-form"
+            action="#"
+            method="post"
+            novalidate
+            aria-labelledby="contact-heading"
+          >
+            <div class="form-row">
+              <div class="field">
+                <label for="first-name">
+                  First Name <span class="required" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="first-name"
+                  name="first-name"
+                  autocomplete="given-name"
+                  required
+                  aria-required="true"
+                  aria-describedby="first-name-error"
+                  placeholder="Jane"
+                />
+                <span class="field-error" id="first-name-error" role="alert">Please enter your first name.</span>
+              </div>
+
+              <div class="field">
+                <label for="last-name">Last Name</label>
+                <input
+                  type="text"
+                  id="last-name"
+                  name="last-name"
+                  autocomplete="family-name"
+                  placeholder="Doe"
+                />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="email">
+                Email Address <span class="required" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                required
+                aria-required="true"
+                aria-describedby="email-error"
+                placeholder="jane@example.com"
+              />
+              <span class="field-error" id="email-error" role="alert">Please enter a valid email address.</span>
+            </div>
+
+            <div class="field">
+              <label for="project-type">Project Type</label>
+              <div class="select-wrapper">
+                <select id="project-type" name="project-type" aria-label="Select your project type">
+                  <option value="">Select a project type…</option>
+                  <option value="web-dev">Web Development</option>
+                  <option value="ui-design">UI / UX Design</option>
+                  <option value="fullstack">Full Stack App</option>
+                  <option value="consulting">Consulting</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="message">
+                Message <span class="required" aria-hidden="true">*</span>
+              </label>
+              <textarea
+                id="message"
+                name="message"
+                required
+                aria-required="true"
+                aria-describedby="message-error"
+                placeholder="Tell me about your project, goals, and timeline…"
+              ></textarea>
+              <span class="field-error" id="message-error" role="alert">Please include a message.</span>
+            </div>
+
+            <button type="submit" class="btn-submit" aria-label="Send contact message">
+              Send Message
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer role="contentinfo">
+    <div class="footer-inner">
+      <nav aria-label="Footer navigation">
+        <ul class="footer-nav" role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="portfolio.html">Work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <p class="footer-copy">
+        <span aria-hidden="true">©</span> <span id="year"></span> Alex Morgan. Built with semantic HTML5 &amp; accessibility in mind.
+      </p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
