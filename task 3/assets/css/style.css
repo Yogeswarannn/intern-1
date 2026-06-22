@@ -1,0 +1,119 @@
+/* Basic Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+#task-form {
+    display: flex;
+    margin-bottom: 1rem;
+}
+
+#task-input {
+    flex: 1;
+    padding: 0.5rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+#task-form button {
+    padding: 0.5rem 1rem;
+    border: none;
+    background: #5cb85c;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-left: 0.5rem;
+}
+
+#task-form button:hover {
+    background: #4cae4c;
+}
+
+.filters {
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.filters button {
+    margin: 0 0.25rem;
+    padding: 0.5rem 1rem;
+    border: 1px solid #ddd;
+    background: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.filters button.active {
+    background: #0275d8;
+    color: white;
+    border-color: #0275d8;
+}
+
+#task-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#task-list li {
+    display: flex;
+    align-items: center;
+    padding: 0.75rem;
+    border-bottom: 1px solid #eee;
+}
+
+#task-list li:last-child {
+    border-bottom: none;
+}
+
+#task-list li.completed span {
+    text-decoration: line-through;
+    color: #aaa;
+}
+
+#task-list li input[type="checkbox"] {
+    margin-right: 1rem;
+}
+
+#task-list li span {
+    flex: 1;
+}
+
+#task-list li .delete-btn {
+    background: #d9534f;
+    color: white;
+    border: none;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    cursor: pointer;
+    visibility: hidden;
+    opacity: 0;
+    transition: visibility 0s, opacity 0.2s linear;
+}
+
+#task-list li:hover .delete-btn {
+    visibility: visible;
+    opacity: 1;
+}
