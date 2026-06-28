@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BrutaShop — A neobrutalism-themed e-commerce store with bold design and curated products." />
+  <title>BrutaShop — Bold E-Commerce</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== TOP BAR ===== -->
+  <div class="top-bar">
+    <marquee behavior="scroll" direction="left" scrollamount="4">
+      🔥 FREE SHIPPING ON ORDERS OVER $50 &nbsp;&nbsp;|&nbsp;&nbsp; 🎉 SUMMER SALE — UP TO 40% OFF &nbsp;&nbsp;|&nbsp;&nbsp; 🚀 NEW ARRIVALS EVERY WEEK &nbsp;&nbsp;|&nbsp;&nbsp; 💳 BUY NOW PAY LATER AVAILABLE
+    </marquee>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <!-- Location Selector -->
+      <div class="nav-location" id="locationBtn">
+        <span class="loc-icon">📍</span>
+        <div class="loc-text">
+          <span class="loc-label">Deliver to</span>
+          <select id="locationSelect" class="loc-select">
+            <option value="new-york">New York</option>
+            <option value="los-angeles">Los Angeles</option>
+            <option value="chicago">Chicago</option>
+            <option value="houston">Houston</option>
+            <option value="phoenix">Phoenix</option>
+            <option value="chennai">Chennai</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Logo -->
+      <a href="#" class="nav-logo" id="logo">
+        <span class="logo-bruta">BRUTA</span><span class="logo-shop">SHOP</span>
+      </a>
+
+      <!-- Search Bar -->
+      <div class="nav-search" id="searchBar">
+        <input type="text" id="searchInput" placeholder="Search for products..." autocomplete="off" />
+        <button class="search-btn" id="searchBtn" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="22" y2="22"/></svg>
+        </button>
+        <div class="search-results" id="searchResults"></div>
+      </div>
+
+      <!-- Nav Actions -->
+      <div class="nav-actions">
+        <button class="nav-action-btn" id="profileBtn" aria-label="Profile">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.418 3.582-8 8-8s8 3.582 8 8"/></svg>
+          <span class="action-label">Profile</span>
+        </button>
+        <button class="nav-action-btn cart-btn" id="cartBtn" aria-label="Cart">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          <span class="cart-badge" id="cartBadge">0</span>
+          <span class="action-label">Cart</span>
+        </button>
+        <button class="nav-hamburger" id="hamburgerBtn" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== MOBILE NAV ===== -->
+  <div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav-content">
+      <div class="mobile-search">
+        <input type="text" id="mobileSearchInput" placeholder="Search products..." />
+      </div>
+      <div class="mobile-location">
+        <span>📍 Deliver to:</span>
+        <select id="mobileLocationSelect" class="loc-select">
+          <option value="new-york">New York</option>
+          <option value="los-angeles">Los Angeles</option>
+          <option value="chicago">Chicago</option>
+          <option value="houston">Houston</option>
+          <option value="phoenix">Phoenix</option>
+          <option value="chennai">Chennai</option>
+        </select>
+      </div>
+      <div class="mobile-links">
+        <a href="#" data-category="all">🏠 Home</a>
+        <a href="#" id="mobileProfileLink">👤 Profile</a>
+        <a href="#" id="mobileCartLink">🛒 Cart</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== CATEGORIES BAR ===== -->
+  <section class="categories-bar" id="categoriesBar">
+    <div class="categories-inner">
+      <button class="category-chip active" data-category="all">
+        <span class="cat-icon">🛍️</span>
+        <span class="cat-label">All</span>
+      </button>
+      <button class="category-chip" data-category="electronics">
+        <span class="cat-icon">💻</span>
+        <span class="cat-label">Electronics</span>
+      </button>
+      <button class="category-chip" data-category="fashion">
+        <span class="cat-icon">👗</span>
+        <span class="cat-label">Fashion</span>
+      </button>
+      <button class="category-chip" data-category="home">
+        <span class="cat-icon">🏠</span>
+        <span class="cat-label">Home & Living</span>
+      </button>
+      <button class="category-chip" data-category="sports">
+        <span class="cat-icon">⚽</span>
+        <span class="cat-label">Sports</span>
+      </button>
+      <button class="category-chip" data-category="books">
+        <span class="cat-icon">📚</span>
+        <span class="cat-label">Books</span>
+      </button>
+      <button class="category-chip" data-category="beauty">
+        <span class="cat-icon">💄</span>
+        <span class="cat-label">Beauty</span>
+      </button>
+      <button class="category-chip" data-category="toys">
+        <span class="cat-icon">🧸</span>
+        <span class="cat-label">Toys</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ===== HERO BANNER ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-badge">NEW COLLECTION 2026</div>
+      <h1 class="hero-title">BOLD STYLE.<br/>BOLD SAVINGS.</h1>
+      <p class="hero-subtitle">Discover curated products with unbeatable prices. No fluff, just stuff you actually want.</p>
+      <div class="hero-ctas">
+        <button class="btn-primary" id="shopNowBtn">SHOP NOW →</button>
+        <button class="btn-secondary">VIEW DEALS</button>
+      </div>
+    </div>
+    <div class="hero-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCT GRID ===== -->
+  <section class="products-section" id="productsSection">
+    <div class="section-header">
+      <h2 class="section-title" id="productsTitle">ALL PRODUCTS</h2>
+      <p class="section-subtitle">Hand-picked just for you</p>
+    </div>
+    <div class="product-grid" id="productGrid">
+      <!-- Filled by JS -->
+    </div>
+  </section>
+
+  <!-- ===== ACCORDION / FAQ ===== -->
+  <section class="accordion-section" id="accordionSection">
+    <div class="section-header">
+      <h2 class="section-title">GOT QUESTIONS?</h2>
+      <p class="section-subtitle">We've got answers</p>
+    </div>
+    <div class="accordion" id="accordion">
+      <div class="accordion-item">
+        <button class="accordion-header" aria-expanded="false">
+          <span>How long does shipping take?</span>
+          <span class="accordion-icon">+</span>
+        </button>
+        <div class="accordion-body">
+          <p>Standard shipping takes 5-7 business days. Express shipping delivers in 2-3 business days. Free shipping is available on orders over $50!</p>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-header" aria-expanded="false">
+          <span>What is your return policy?</span>
+          <span class="accordion-icon">+</span>
+        </button>
+        <div class="accordion-body">
+          <p>We offer a 30-day hassle-free return policy. Items must be unused and in original packaging. Refunds are processed within 5-7 business days.</p>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-header" aria-expanded="false">
+          <span>Do you ship internationally?</span>
+          <span class="accordion-icon">+</span>
+        </button>
+        <div class="accordion-body">
+          <p>Yes! We ship to over 50 countries worldwide. International shipping rates and times vary by location. Check our shipping calculator at checkout.</p>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-header" aria-expanded="false">
+          <span>How can I track my order?</span>
+          <span class="accordion-icon">+</span>
+        </button>
+        <div class="accordion-body">
+          <p>Once your order ships, you'll receive a tracking number via email. You can also track your order in real-time from your profile dashboard.</p>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-header" aria-expanded="false">
+          <span>Are there any payment plans available?</span>
+          <span class="accordion-icon">+</span>
+        </button>
+        <div class="accordion-body">
+          <p>Yes! We offer Buy Now, Pay Later through our partners. Split your purchase into 4 interest-free installments at checkout.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CART SIDEBAR ===== -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>YOUR CART</h3>
+      <button class="cart-close" id="cartClose" aria-label="Close cart">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty" id="cartEmpty">
+        <span class="cart-empty-icon">🛒</span>
+        <p>Your cart is empty</p>
+        <button class="btn-primary" id="cartShopBtn">START SHOPPING</button>
+      </div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none;">
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cartTotal">$0.00</span>
+      </div>
+      <button class="btn-primary checkout-btn" id="checkoutBtn">CHECKOUT →</button>
+    </div>
+  </aside>
+
+  <!-- ===== PROFILE MODAL ===== -->
+  <div class="modal-overlay" id="profileOverlay"></div>
+  <div class="profile-modal" id="profileModal">
+    <div class="profile-header">
+      <h3>MY PROFILE</h3>
+      <button class="modal-close" id="profileClose" aria-label="Close profile">✕</button>
+    </div>
+    <div class="profile-body">
+      <div class="profile-avatar">👤</div>
+      <div class="profile-info">
+        <h4>Guest User</h4>
+        <p>guest@brutashop.com</p>
+      </div>
+      <div class="profile-links">
+        <a href="#" class="profile-link">📦 My Orders</a>
+        <a href="#" class="profile-link">❤️ Wishlist</a>
+        <a href="#" class="profile-link">⚙️ Settings</a>
+        <a href="#" class="profile-link">🔑 Login / Sign Up</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h4 class="footer-heading">BRUTASHOP</h4>
+        <p class="footer-about">Bold designs, bold prices. Your one-stop shop for everything you didn't know you needed.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-link" aria-label="Instagram" title="Instagram">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Twitter / X" title="Twitter / X">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 4l6.5 8L4 20h2l5.5-6.8L16 20h4l-6.8-8.5L20 4h-2l-5.2 6.3L8 4H4z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Facebook" title="Facebook">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="YouTube" title="YouTube">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="currentColor" stroke="none"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">SHOP</h4>
+        <ul class="footer-links">
+          <li><a href="#">New Arrivals</a></li>
+          <li><a href="#">Best Sellers</a></li>
+          <li><a href="#">Sale Items</a></li>
+          <li><a href="#">Gift Cards</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">HELP</h4>
+        <ul class="footer-links">
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Shipping Info</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">COMPANY</h4>
+        <ul class="footer-links">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 BrutaShop. All rights reserved. Built with ❤️ and bold borders.</p>
+    </div>
+  </footer>
+
+  <!-- ===== TOAST ===== -->
+  <div class="toast" id="toast">
+    <span id="toastMessage">Item added to cart!</span>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
